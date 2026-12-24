@@ -21,9 +21,9 @@ Requirements: JDK 17, Android SDK platform 36, and Gradle 8.14.3.
 
 Run:
 
-    gradle --no-daemon :app:assembleRelease
+    gradle --no-daemon :app:assembleDebug
 
-The APK is written to app/build/outputs/apk/debug/. GitHub releases attach a debug-signed development APK for sideloading. This is not a Play Store production build; stable update signing requires a private release keystore configured as GitHub Actions secrets.
+The debug APK is written to app/build/outputs/apk/debug/app-debug.apk. GitHub releases attach this debug-signed development APK for sideloading. It is not a Play Store production build; production distribution requires a private release keystore and a separately configured signing workflow.
 
 ## Installation
 
